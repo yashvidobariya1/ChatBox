@@ -72,7 +72,6 @@ export default function EditAppointmentModal({
                   setFormData({ ...formData, date: e.target.value })
                 }
               />
-              {/* <span className="icon">📅</span> */}
             </div>
           </div>
 
@@ -87,7 +86,6 @@ export default function EditAppointmentModal({
                     setFormData({ ...formData, startTime: e.target.value })
                   }
                 />
-                {/* <span className="icon">⏰</span> */}
               </div>
             </div>
 
@@ -101,7 +99,6 @@ export default function EditAppointmentModal({
                     setFormData({ ...formData, endTime: e.target.value })
                   }
                 />
-                {/* <span className="icon">⏰</span> */}
               </div>
             </div>
           </div>
